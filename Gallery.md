@@ -4,7 +4,7 @@ Rendered with [Purple Pi](https://github.com/nschloe/purple-pi?activate).
 
 If \\(n\\) and \\(a\\) are coprime positive integers, then \\(a\\) raised to the power of the totient of \\(n\\) is congruent to one, modulo \\(n\\), or:
 \\[
-a^{\varphi (n)}\equiv 1{\pmod {n}} a^{\varphi (n)} \equiv 1 \pmod{n}
+a^{\varphi (n)} \equiv 1 \pmod{n}
 \\]
 where \\(\varphi (n)\varphi (n)\\) is Euler's totient function.
 
