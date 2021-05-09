@@ -5,7 +5,7 @@ E = m c^2
 $$
 
 
-#### Cauchy's integral formula
+#### [Cauchy's integral formula](https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula)
 
 Let \\(U\\) be an open subset of the complex plane \\(\mathbb{C}\\), and suppose the closed
 disk \\(D\\) defined as
