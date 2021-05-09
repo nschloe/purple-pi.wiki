@@ -6,7 +6,7 @@ If \\(n\\) and \\(a\\) are coprime positive integers, then \\(a\\) raised to the
 \\[
 a^{\varphi (n)} \equiv 1 \pmod{n}
 \\]
-where \\(\varphi (n)\varphi (n)\\) is Euler's totient function.
+where \\(\varphi (n)\\) is Euler's totient function.
 
 
 #### [Cauchy's integral formula](https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula)
