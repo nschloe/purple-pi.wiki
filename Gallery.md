@@ -12,8 +12,8 @@ where \\(\varphi (n)\\) is Euler's totient function.
 
 Suppose \\(V\\) is a subset of \\(\mathbb {R} ^{n}\\) (in the case of \\(n = 3\\), \\(V\\) represents a volume in three-dimensional space) which is compact and has a piecewise smooth boundary \\(S\\) (also indicated with \\(\\partial V = S\\)). If \\(F\\) is a continuously differentiable vector field defined on a neighborhood of \\(V\\), then
 \\[
-\iiint_V \left(\mathbf{\nabla} \cdot \mathbf{F} \right)\,dV
-= \oiint_S (\mathbf {F} \cdot \mathbf{\hat{n}})\,dS.
+\\iiint_V \\left(\\mathbf{\\nabla} \\cdot \\mathbf{F} \\right)\\,dV
+= \\oiint_S (\\mathbf {F} \\cdot \\mathbf{\\hat{n}})\\,dS.
 \\]
 The left side is a volume integral over the volume \\(V\\), the right side is the surface integral over the boundary of the volume \\(V\\). The closed manifold \\(\\partial V\\) is oriented by outward-pointing normals, and \\(n\\) is the outward pointing unit normal at each point on the boundary \\(\\partial V\\).
 
