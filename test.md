@@ -1,11 +1,11 @@
 [Purple Pi](https://github.com/nschloe/purple-pi?activate)
 
 $$
-H = \begin{pmatrix}
-  \alpha_1 & \beta_1 & \gamma_1  & \delta_1
-\end{pmatrix}
+\begin{bmatrix}
+   a & b \\
+   c & d
+\end{bmatrix}
 $$
-
 lorem
 
 $$
