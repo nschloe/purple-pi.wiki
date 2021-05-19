@@ -3,7 +3,7 @@
 $$
 A = \begin{bmatrix}
    a & b \\\\
-   c & d
+   c & d  
 \end{bmatrix}
 $$
 lorem
