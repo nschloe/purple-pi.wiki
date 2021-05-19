@@ -8,8 +8,7 @@ A = \begin{bmatrix}
 $$
 lorem
 $$
-H =
-\begin{bmatrix}
+H = \begin{bmatrix}
     \alpha_1 & \beta_1 & \gamma_1  & \delta_1 \\\\
        \alpha_2 & \beta_2 & \gamma_2  & \delta_2
       \end{bmatrix}
