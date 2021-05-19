@@ -1,5 +1,10 @@
 [Purple Pi](https://github.com/nschloe/purple-pi?activate)
-$$H = \alpha_1 & \beta_1 & \gamma_1  & \delta_1$$
+
+$$H =  \begin{bmatrix} \alpha_1 & \beta_1 & \gamma_1  & \delta_1\end{bmatrix}
+$$
+
+bla
+
 $$
 H = \begin{bmatrix}
       \alpha_1 & \beta_1 & \gamma_1  & \delta_1 \\\\
