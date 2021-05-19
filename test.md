@@ -1,6 +1,4 @@
-$$
-H = \alpha_1 & \beta_1 & \gamma_1  & \delta_1
-$$
+$$H = \alpha_1 & \beta_1 & \gamma_1  & \delta_1$$
 $$
 H = \begin{bmatrix}
       \alpha_1 & \beta_1 & \gamma_1  & \delta_1 \\\\
