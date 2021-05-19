@@ -1,6 +1,7 @@
 [Purple Pi](https://github.com/nschloe/purple-pi?activate)
 
-$$H =  \begin{bmatrix} \alpha_1 & \beta_1 & \gamma_1  & \delta_1\end{bmatrix}
+$$
+H =  \begin{bmatrix} \alpha_1 & \beta_1 & \gamma_1  & \delta_1\end{bmatrix}
 $$
 
 bla
