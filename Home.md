@@ -1,1 +1,1 @@
-Welcome to the green-pi wiki!
+Welcome to the Purple Pi wiki!
