@@ -1,23 +1,21 @@
-[Purple Pi](https://github.com/nschloe/purple-pi?activate)
-
 No spaces:
-$$
+```math
 A = \begin{bmatrix}
-   a & b \\\\
+   a & b \\
    c & d
 \end{bmatrix}
-$$
+```
 One space:
-$$
+```math
 A = \begin{bmatrix}
    a & b \\\\
    c & d 
 \end{bmatrix}
-$$
+```
 Two spaces:
-$$
+```math
 A = \begin{bmatrix}
    a & b \\\\
    c & d  
 \end{bmatrix}
-$$
+```
