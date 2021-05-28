@@ -8,7 +8,7 @@ where $`\varphi(n)`$ is Euler's totient function.
 
 #### [Divergence theorem](https://en.wikipedia.org/wiki/Divergence_theorem)
 
-Suppose $`V`$ is a subset of $`\mathbb {R} ^{n}`$ (in the case of $`n = 3`$, $`V`$ represents a volume in three-dimensional space) which is compact and has a piecewise smooth boundary $`S`$ (also indicated with $`\partial V = S`$). If $`F`$ is a continuously differentiable vector field defined on a neighborhood of $`V`$, then
+Suppose $`V`$ is a subset of $`\mathbb{R}^{n}`$ (in the case of $`n = 3`$, $`V`$ represents a volume in three-dimensional space) which is compact and has a piecewise smooth boundary $`S`$ (also indicated with $`\partial V = S`$). If $`F`$ is a continuously differentiable vector field defined on a neighborhood of $`V`$, then
 ```math
 \iiint_V \left(\mathbf{\nabla} \cdot \mathbf{F} \right)\,dV
 = \oint_S (\mathbf {F} \cdot \mathbf{\hat{n}})\,dS.
