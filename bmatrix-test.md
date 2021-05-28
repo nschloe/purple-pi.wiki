@@ -8,14 +8,14 @@ A = \begin{bmatrix}
 One space:
 ```math
 A = \begin{bmatrix}
-   a & b \\\\
+   a & b \\
    c & d 
 \end{bmatrix}
 ```
 Two spaces:
 ```math
 A = \begin{bmatrix}
-   a & b \\\\
+   a & b \\
    c & d  
 \end{bmatrix}
 ```
