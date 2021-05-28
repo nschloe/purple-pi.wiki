@@ -2,7 +2,7 @@ Rendered with [Purple Pi](https://github.com/nschloe/purple-pi?activate).
 
 #### [Euler's theorem](https://en.wikipedia.org/wiki/Euler's_theorem)
 
-If \\(n\\) and \\(a\\) are coprime positive integers, then \\(a\\) raised to the power of the totient of \\(n\\) is congruent to one, modulo \\(n\\), or:
+If $`n`$ and \\(a\\) are coprime positive integers, then \\(a\\) raised to the power of the totient of \\(n\\) is congruent to one, modulo \\(n\\), or:
 ```math
 a^{\varphi (n)} \equiv 1 \pmod{n}
 ```
