@@ -1,10 +1,10 @@
 #### [Euler's theorem](https://en.wikipedia.org/wiki/Euler's_theorem)
 
-If $`n`$ and \\(a\\) are coprime positive integers, then \\(a\\) raised to the power of the totient of \\(n\\) is congruent to one, modulo \\(n\\), or:
+If $`n`$ and $`a`$ are coprime positive integers, then $`a`$ raised to the power of the totient of $`n`$ is congruent to one, modulo $`n`$, or:
 ```math
 a^{\varphi (n)} \equiv 1 \pmod{n}
 ```
-where \\(\varphi (n)\\) is Euler's totient function.
+where $`\varphi(n)`$ is Euler's totient function.
 
 #### [Divergence theorem](https://en.wikipedia.org/wiki/Divergence_theorem)
 
@@ -25,6 +25,6 @@ D = \bigl\{z:|z-z_{0}|\leq r\bigr\}
 is completely contained in \\(U\\). Let \\(f: U\to\mathbb{C}\\) be a holomorphic function, and
 let \\(\gamma\\) be the circle, oriented counterclockwise, forming the boundary of \\(D\\).
 Then for every \\(a\\) in the interior of \\(D\\),
-$$
+```math
 f(a) = \frac{1}{2\pi i} \oint _{\gamma}\frac{f(z)}{z-a} dz.
-$$
+```
