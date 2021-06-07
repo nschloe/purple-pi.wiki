@@ -1,5 +1,6 @@
+```
 <canvas id="line-chart" width="800" height="450"></canvas>
-
+```
 ```chartjs
 new Chart(document.getElementById("line-chart"), {
   type: 'line',
