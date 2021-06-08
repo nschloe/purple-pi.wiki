@@ -3,7 +3,7 @@ some text
 <canvas id="line-chart" width="800" height="450"></canvas>
 ```
 ```chartjs-js
-new Chart(document.getElementById("line-chart"), {
+{
   type: 'line',
   data: {
     labels: [1500,1600,1700,1750,1800,1850,1900,1950,1999,2050],
@@ -41,5 +41,5 @@ new Chart(document.getElementById("line-chart"), {
       text: 'World population per region (in millions)'
     }
   }
-});
+}
 ```
