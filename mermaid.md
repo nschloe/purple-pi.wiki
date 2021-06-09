@@ -1,0 +1,7 @@
+some text
+```mermaid
+pie
+"Dogs" : 386
+"Cats" : 85
+"Rats" : 15
+```
