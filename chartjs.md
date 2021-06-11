@@ -2,7 +2,6 @@ some text
 ```chartjs
 {
   "canvas": {
-    "id": "line-chart",
     "width": "800",
     "height": "450"
   },
@@ -51,7 +50,6 @@ and more text
 ```chartjs
 {
   "canvas": {
-    "id": "myChart",
     "width": "400",
     "height": "400"
   },
