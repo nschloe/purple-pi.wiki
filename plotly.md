@@ -49,7 +49,7 @@ xyz
   }
 }
 ```
-```
+```js
 trace1 = {
   line: {shape: 'linear'}, 
   mode: 'lines+markers', 
