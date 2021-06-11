@@ -42,7 +42,7 @@ xyz
       "font": {
         "family": "Arial, sans-serif",
         "size": 20,
-        "color": "grey",
+        "color": "grey"
       }
     },
     "title": "Data Labels on the Plot"
