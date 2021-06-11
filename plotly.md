@@ -51,43 +51,44 @@ abc
 ```
 xyz
 ```plotly
-{ "data": [
+{ "data":
+ [
 {
-  line: {shape: 'linear'}, 
-  mode: 'lines+markers', 
-  name: ''linear'', 
-  type: 'scatter', 
-  x: [1, 2, 3, 4, 5], 
-  y: [1, 3, 2, 3, 1], 
-  hoverinfo: 'name'
-}
-{
-  line: {shape: 'spline'}, 
-  mode: 'lines+markers', 
-  name: ''spline'', 
-  type: 'scatter', 
-  x: [1, 2, 3, 4, 5], 
-  y: [6, 8, 7, 8, 6], 
-  text: ['tweak line smoothness<br>with 'smoothing' in line object'], 
-  hoverinfo: 'text+name'
+  "line": {"shape": "linear"}, 
+  "mode": "lines+markers", 
+  "name": "linear", 
+  "type": "scatter", 
+  "x": [1, 2, 3, 4, 5], 
+  "y": [1, 3, 2, 3, 1], 
+  "hoverinfo": "name"
 },
 {
-  line: {shape: 'vhv'}, 
-  mode: 'lines+markers', 
-  name: ''vhv'', 
-  type: 'scatter', 
-  x: [1, 2, 3, 4, 5], 
-  y: [11, 13, 12, 13, 11], 
-  hoverinfo: 'name'
+  "line": {"shape": "spline"}, 
+  "mode": "lines+markers", 
+  "name": "spline", 
+  "type": "scatter", 
+  "x": [1, 2, 3, 4, 5], 
+  "y": [6, 8, 7, 8, 6], 
+  "text": ["tweak line smoothness<br>with 'smoothing' in line object"], 
+  "hoverinfo": "text+name"
 },
 {
-  line: {shape: 'hvh'}, 
-  mode: 'lines+markers', 
-  name: ''hvh'', 
-  type: 'scatter', 
-  x: [1, 2, 3, 4, 5], 
-  y: [16, 18, 17, 18, 16], 
-  hoverinfo: 'name'
+  "line": {"shape": "vhv"}, 
+  "mode": "lines+markers", 
+  "name": "vhv", 
+  "type": "scatter", 
+  "x": [1, 2, 3, 4, 5], 
+  "y": [11, 13, 12, 13, 11], 
+  "hoverinfo": "name"
+},
+{
+  "line": {"shape": "hvh"}, 
+  "mode": "lines+markers", 
+  "name": "hvh", 
+  "type": "scatter", 
+  "x": [1, 2, 3, 4, 5], 
+  "y": [16, 18, 17, 18, 16], 
+  "hoverinfo": "name"
 },
 {
   line: {shape: 'vh'}, 
