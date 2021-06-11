@@ -45,7 +45,7 @@ xyz
         "color": "grey",
       }
     },
-    title: "Data Labels on the Plot"
+    "title": "Data Labels on the Plot"
   }
 }
 ```
