@@ -91,22 +91,22 @@ xyz
   "hoverinfo": "name"
 },
 {
-  line: {shape: 'vh'}, 
-  mode: 'lines+markers', 
-  name: ''vh'', 
-  type: 'scatter', 
-  x: [1, 2, 3, 4, 5], 
-  y: [21, 23, 22, 23, 21], 
-  hoverinfo: 'name'
+  "line": {"shape": "vh"}, 
+  "mode": "lines+markers", 
+  "name": "vh", 
+  "type": "scatter", 
+  "x": [1, 2, 3, 4, 5], 
+  "y": [21, 23, 22, 23, 21], 
+  "hoverinfo": "name"
 },
 {
-  line: {shape: 'hv'}, 
-  mode: 'lines+markers', 
-  name: ''hv'', 
-  type: 'scatter', 
-  x: [1, 2, 3, 4, 5], 
-  y: [26, 28, 27, 28, 26], 
-  hoverinfo: 'name'
+  "line": {"shape": "hv"}, 
+  "mode": "lines+markers", 
+  "name": "hv", 
+  "type": "scatter", 
+  "x": [1, 2, 3, 4, 5], 
+  "y": [26, 28, 27, 28, 26], 
+  "hoverinfo": "name"
 }
 ],
 "layout": {"legend": {
