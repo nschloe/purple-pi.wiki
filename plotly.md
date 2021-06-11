@@ -38,14 +38,14 @@ xyz
     },
     "legend": {
       "y": 0.5,
-      "yref": 'paper',
+      "yref": "paper",
       "font": {
-        "family": 'Arial, sans-serif',
+        "family": "Arial, sans-serif",
         "size": 20,
-        "color": 'grey',
+        "color": "grey",
       }
     },
-    title:'Data Labels on the Plot'
+    title: "Data Labels on the Plot"
   }
 }
 ```
